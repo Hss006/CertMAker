@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 130">
+  <!-- AWS Text -->
+  <text x="10" y="80" font-family="sans-serif" font-size="80" font-weight="bold" fill="#232F3E">aws</text>
+  
+  <!-- Smile Arrow -->
+  <path d="M15,95 Q60,130 130,90" fill="none" stroke="#FF9900" stroke-width="6" stroke-linecap="round"/>
+  <path d="M130,90 L120,95 L125,100 Z" fill="#FF9900" stroke="#FF9900" stroke-width="2"/>
+  
+  <!-- Academy Text -->
+  <text x="160" y="80" font-family="sans-serif" font-size="50" fill="#232F3E" font-weight="400">academy</text>
+</svg>

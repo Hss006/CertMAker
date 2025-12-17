@@ -1,0 +1,5 @@
+{
+  "name": "Batch Certificate Generator",
+  "description": "A React application to generate and batch export high-resolution certificates from CSV data.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 500">
+  <!-- Shield Background -->
+  <path d="M50,20 L250,20 L250,180 C250,280 150,340 150,340 C150,340 50,280 50,180 Z" fill="#001F3F" stroke="#2E7D32" stroke-width="5"/>
+  
+  <!-- Stylized Symbol (Green) -->
+  <g transform="translate(100, 80) scale(1)">
+    <path d="M0,50 Q50,0 100,50 L80,100 L20,100 Z" fill="#2E7D32" />
+    <circle cx="50" cy="50" r="8" fill="#FFFDF5" />
+    <rect x="25" y="80" width="50" height="8" fill="#FFFDF5" />
+  </g>
+  
+  <!-- Text -->
+  <text x="150" y="390" font-family="serif" font-size="28" fill="#001F3F" text-anchor="middle" font-weight="bold" letter-spacing="2">INSTITUTO</text>
+  <text x="150" y="430" font-family="serif" font-size="28" fill="#001F3F" text-anchor="middle" font-weight="bold" letter-spacing="2">CHAPULTEPEC</text>
+  <text x="150" y="470" font-family="serif" font-size="24" fill="#001F3F" text-anchor="middle" font-weight="bold" letter-spacing="4">NORTE</text>
+</svg>

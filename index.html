@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Certificate Generator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Added crossorigin="anonymous" to allow script access to CSS rules for image capture -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:ital,wght@0,300;0,400;0,700;1,300&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" crossorigin="anonymous">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              cream: '#FFFDF5',
+              navy: '#001F3F',
+              forest: '#2E7D32',
+              gold: '#D4AF37',
+              'gold-light': '#F4E7BE',
+              'gold-dark': '#B59428',
+            },
+            fontFamily: {
+              serif: ['"Playfair Display"', 'serif'],
+              sans: ['"Lato"', 'sans-serif'],
+              header: ['"Cinzel"', 'serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Keep print container off-screen but technically "visible" for rendering engine */
+      #print-container {
+        position: fixed;
+        left: -9999px;
+        top: -9999px;
+        z-index: -100;
+        pointer-events: none;
+        visibility: visible;
+      }
+      .certificate-shadow {
+        box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.3);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "jszip": "https://esm.sh/jszip@^3.10.1",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.561.0",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "html-to-image": "https://esm.sh/html-to-image@^1.11.13",
+    "papaparse": "https://esm.sh/papaparse@^5.5.3"
+  }
+}
+</script>
+</head>
+  <body class="bg-gray-100 text-gray-800 antialiased">
+    <div id="root"></div>
+  </body>
+</html>
